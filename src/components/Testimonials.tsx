@@ -315,6 +315,41 @@ export default function TestimonialVideos() {
                 </p>
               </div>
             </div>
+
+            {/* Third Testimonial */}
+            <div className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.05] backdrop-blur-xl shadow-lg p-6 md:p-8">
+              <div className="pointer-events-none absolute -inset-px rounded-2xl bg-gradient-to-r from-[#00E0FF]/0 via-[#3F5DCC]/10 to-[#00FFC6]/0 opacity-0 blur-md transition-opacity group-hover:opacity-100" />
+              <div className="relative z-10">
+                <p className="mb-4 text-xs text-white/50">July 20, 2026</p>
+                <div className="space-y-4 text-sm leading-relaxed text-white/80 md:text-base">
+                  <p>
+                    Ivan is an expert in the study mind development. He has a
+                    deep understanding of how people think, the language and
+                    mannerisms in which they communicate and their resulting
+                    behavior.
+                  </p>
+                  <p>
+                    He has an ability to dissect each of these areas to the
+                    precise key factors that drive them, revealing patterns and
+                    providing foundational tips which allow you to be more
+                    accurate and efficient when dealing with others.
+                  </p>
+                  <p>
+                    Ivan is like a mirror, he honestly reflects back to you
+                    areas in which you can improve and shows you tangible
+                    methods to get there. He uses practical, relatable examples
+                    to get his point across. He truly wants to help you be
+                    better.
+                  </p>
+                  <p>
+                    Combine this with his extraordinary insight and quick
+                    wit&hellip; Ivan makes learning fun and is an absolute joy
+                    to work with.
+                  </p>
+                </div>
+                <p className="mt-6 font-semibold text-white">Tammy Haynes</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
