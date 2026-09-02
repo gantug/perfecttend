@@ -350,6 +350,27 @@ export default function TestimonialVideos() {
                 <p className="mt-6 font-semibold text-white">Tammy Haynes</p>
               </div>
             </div>
+
+            {/* Fourth Testimonial */}
+            <div className="group relative overflow-hidden rounded-2xl border border-white/10 bg-white/[0.05] backdrop-blur-xl shadow-lg p-6 md:p-8">
+              <div className="pointer-events-none absolute -inset-px rounded-2xl bg-gradient-to-r from-[#00E0FF]/0 via-[#3F5DCC]/10 to-[#00FFC6]/0 opacity-0 blur-md transition-opacity group-hover:opacity-100" />
+              <div className="relative z-10">
+                <p className="mb-4 text-xs text-white/50">May–July 2026</p>
+                <div className="space-y-4 text-sm leading-relaxed text-white/80 md:text-base">
+                  <p>
+                    I throughly enjoyed the lessons with Ivan. He is always
+                    curious and doesn&apos;t consider himself done with his
+                    learning, so he is constantly trying new things and
+                    practicing what he teaches, improving himself. He lives a
+                    life where manifestation and intentionality are commonplace
+                    and, since seeing is believing, he is happy to demonstrate
+                    his abilities on the spot to help his students break
+                    through difficult-to-believe concepts.
+                  </p>
+                </div>
+                <p className="mt-6 font-semibold text-white">Andres Castano</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
