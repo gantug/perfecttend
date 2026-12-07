@@ -92,36 +92,6 @@ export default function About() {
                         psychotherapy, teaching, management, healing, and human
                         potential.
                       </p>
-                      <p className="text-sm md:text-lg leading-relaxed">
-                        Ivan is one of the rare practitioners who can{" "}
-                        <span className="font-semibold underline underline-offset-4">
-                          demonstrate detailed intuitive awareness on demand
-                        </span>
-                        . Parapsychology research suggests as few as{" "}
-                        <span className="underline underline-offset-4">
-                          1 in 1000
-                        </span>{" "}
-                        claimed psychics can do so reliably.
-                      </p>
-                      <div className="text-sm md:text-base text-[#CFE7FF] space-y-2">
-                        <a
-                          href="https://www.youtube.com/watch?v=jiforOAnXWs"
-                          target="_blank"
-                          className="inline-flex items-center hover:text-white transition-colors"
-                          rel="noreferrer"
-                        >
-                          Intuition expertise →
-                        </a>
-                        <br />
-                        <a
-                          href="https://www.youtube.com/watch?v=XSYRvLZLgmk"
-                          target="_blank"
-                          className="inline-flex items-center hover:text-white transition-colors"
-                          rel="noreferrer"
-                        >
-                          Typical clairvoyance demo →
-                        </a>
-                      </div>
                     </motion.div>
                   )}
                 </AnimatePresence>
