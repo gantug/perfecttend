@@ -78,7 +78,7 @@ export default function Hero() {
             </span>
             <br className="hidden sm:block" />
             <span className="text-white/90">
-              Positive Psychology & Intuitive Coaching
+              Positive Psychology & Mind Technology
             </span>
           </motion.h1>
 
@@ -86,7 +86,7 @@ export default function Hero() {
             variants={fadeUp}
             className="mt-5 max-w-2xl text-center md:text-left text-base md:text-lg text-[#E1E2F5]/90"
           >
-            Unlock latent potential. Train intuition. Build durable growth.
+            Unlock latent potential. Train your mind. Build holistic success.
           </motion.p>
 
           <motion.div
