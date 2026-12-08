@@ -47,7 +47,7 @@ export default function Home() {
       <About />
       <Experience />
       <Works />
-      <IntutorProgram />
+      {/* <IntutorProgram /> */}
       <PaymentSection
         accountHolder="Ivan Hopkins"
         bic="BOFIIE2DXXX"
