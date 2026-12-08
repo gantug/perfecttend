@@ -14,7 +14,7 @@ export default function OneToOneSession() {
       </p>
 
       <p>
-        A single session costs <strong>€250</strong> or <strong>$300</strong>.
+        A single online and consultation session costs <strong>€250</strong> or <strong>$300</strong>.
         For depth and durable results, multiple sessions are recommended.
       </p>
 
@@ -43,6 +43,7 @@ export default function OneToOneSession() {
           "Visualization with power",
           "Practical intuition for decisions",
           "Physical and mental relaxation",
+          "In person extended session",
         ].map((t) => (
           <li
             key={t}
