@@ -54,8 +54,8 @@ export default function Experience() {
                     meta: "2012 - Present",
                   },
                   {
-                    title: "'Real magic' Performer and Entertainer",
-                    meta: "2020 - Present",
+                    title: "Accelerated Learning, Positive Psychology and Mind Technology Trainer",
+                    meta: "2012 - Present",
                   },
                   { title: "Head of Languages Department" },
                   { title: "Language and literature lecturer" },
