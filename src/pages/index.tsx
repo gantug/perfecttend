@@ -27,7 +27,7 @@ export default function Home() {
         description="Your intuitor helping you uncover your latent and inner power."
         openGraph={{
           url: "https://www.perfecttend.com/",
-          title: "Ivan Hopkins | The Attention Trainer",
+          title: "Ivan Hopkins | The Mind Technology Trainer",
           description:
             "Your intuitor helping you uncover your latent and inner power.",
           images: [
