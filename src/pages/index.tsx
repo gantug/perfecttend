@@ -44,9 +44,9 @@ export default function Home() {
       />
       <Header />
       <Hero />
-      <About />
-      <Experience />
       <Works />
+      <Experience />
+      <About />
       {/* <IntutorProgram /> */}
       <PaymentSection
         accountHolder="Ivan Hopkins"
