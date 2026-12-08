@@ -14,7 +14,7 @@ export default function OneToOneSession() {
       </p>
 
       <p>
-        A single session costs <strong>€180</strong> or <strong>$200</strong>.
+        A single session costs <strong>€250</strong> or <strong>$300</strong>.
         For depth and durable results, multiple sessions are recommended.
       </p>
 
