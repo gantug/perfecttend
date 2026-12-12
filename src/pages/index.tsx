@@ -9,6 +9,7 @@ import PaymentSection from "@/components/Payment";
 import TestimonialVideos from "@/components/Testimonials";
 import Videos from "@/components/Videos";
 import Works from "@/components/Works";
+import WorkshopGallery from "@/components/WorkshopGallery";
 import { NextSeo } from "next-seo";
 import { Poppins } from "next/font/google";
 
@@ -48,6 +49,7 @@ export default function Home() {
       <Experience />
       <About />
       {/* <IntutorProgram /> */}
+      <WorkshopGallery />
       <PaymentSection
         accountHolder="Ivan Hopkins"
         bic="BOFIIE2DXXX"
