@@ -155,7 +155,7 @@ export default function Header() {
             smooth={true}
             duration={500}
           >
-            About me
+            About The Intutor Program
           </Link>
         </div>
         <div className="opacity-50 hover:opacity-100 transition duration-300 cursor-pointer">
